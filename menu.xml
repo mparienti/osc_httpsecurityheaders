@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OX>
+ <OXMENU id="NAVIGATION_ESHOPADMIN">
+    <MAINMENU id="mxservice">
+      <SUBMENU id="httpsecurityheaders_main" cl="osc_httpsecurityheaders_admin" rights="malladmin">
+        <TAB />
+      </SUBMENU>
+    </MAINMENU>
+  </OXMENU>
+</OX>
